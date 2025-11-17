@@ -1,0 +1,5 @@
+{
+  "name": "ViBe AI",
+  "description": "Create and edit images with the power of AI. Generate stunning visuals from text prompts or upload your own photos and describe your edits. Powered by Gemini 2.5 Flash Image and created by Kawsar Mahmud.",
+  "requestFramePermissions": []
+}
